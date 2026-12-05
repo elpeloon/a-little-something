@@ -1,0 +1,175 @@
+endermite:
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=14;hasParticles=true} @self ~onSpawn 
+
+creaking:
+  Drops:
+  - enchanted_golden_apple 1 1
+wither:
+  Drops:
+  - nether_star 1 1
+  DamageModifiers:
+  - PROJECTILE -0.01
+slime:
+  Skills:
+  - potion{type=INVISIBILITY;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  - potion{type=GLOWING;duration=999999;level=0;hasParticles=false} @self ~onSpawn 
+
+iron_golem:
+  AIGoalSelectors:
+  - 0 clear
+  - 1 meleeattack
+  - 2 randomstroll
+  AITargetSelectors:
+  - 0 clear
+  - 1 players
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=3;hasParticles=false} @self ~onSpawn 
+  - skill{skill=King_of_Enduranced5} @self ~onSpawn 0.25
+
+cave_spider:
+  Skills:
+  - potion{type=poison;duration=300;level=4;hasParticles=true} @trigger ~onAttack
+  - randomskill{
+    skills=
+    VelocidadII,
+    FuerzaII,
+    RegeneracionII,
+    Invisible,
+    JUMPI,
+    DAMAGE_RESISTANCEI
+    } ~onSpawn
+  - randomskill{
+    skills=
+    VelocidadII,
+    FuerzaII,
+    RegeneracionII,
+    Invisible,
+    JUMPI,
+    DAMAGE_RESISTANCEI
+    } ~onSpawn
+  - randomskill{
+    skills=
+    VelocidadII,
+    FuerzaII,
+    RegeneracionII,
+    Invisible,
+    JUMPI,
+    DAMAGE_RESISTANCEI
+    } ~onSpawn
+
+zombie:
+  Equipment:
+  - Zombie_d1 HAND
+  - iron_helmet HEAD
+  - iron_chestplate CHEST
+  - iron_leggings LEGS
+  - iron_boots FEET
+  Skills:
+  - potion{type=SPEED;duration=999999;level=1;hasParticles=true} @self ~onSpawn 
+
+piglin:
+  Health: 48
+  Equipment:
+  - netherite_sword{enchants=DAMAGE_ALL:5} hand
+
+villager:
+  Skills:
+  - remove @self ~onSpawn
+
+squid:
+  Skills:
+  - remove @self ~onSpawn
+warden:
+  Display: '&3Mini Warden'
+  Health: 100
+  Options:
+    Scale: 0.6
+  Drops:
+  - experience_bottle 32 1
+pig:
+  Options:
+    PreventOtherDrops: true
+    
+cow:
+  Options:
+    PreventOtherDrops: true
+    
+sheep:
+  Options:
+    PreventOtherDrops: true
+    
+chicken:
+  Options:
+    PreventOtherDrops: true
+    
+creeper:
+  Health: 1
+  Options:
+    SuperCharged: true
+    Scale: 0.7
+skeleton:
+  Skills:
+  - randomskill{
+    skills=
+    skeleton4,
+    skeleton3,
+    skeleton1,
+    skeleton2,
+    } @self ~onSpawn
+  - remove @self ~onSpawn
+  
+vindicator:
+  Equipment:
+  - netherite_axe hand
+  
+pillager:
+  Equipment:
+  - crossbow{enchants=QUICK_CHARGE:3} HAND
+  
+illusioner:
+  Equipment:
+  - bow{enchants=ARROW_DAMAGE:10} hand
+  
+ravager:
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=9;hasParticles=false} @self ~onSpawn
+  - effect:spin{duration=20;velocity=20} @Trigger ~onAttack
+breeze:
+  Skills:
+  - swap @trigger ~onBowHit 
+  
+snow_golem:
+  Skills:
+  - damage{amount=50} @trigger ~onBowHit
+  AIGoalSelectors:
+  - clear
+  - rangedattack
+  - randomstroll
+  AITargetSelectors:
+  - clear
+  - players
+  - golems
+  Options:
+   Despawn: NORMAL
+   
+silverfish:
+  Skills:
+  - summon{type=mini_warden;amount=1;radius=0} @self ~onDeath 0.25
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=4;hasParticles=false} @self ~onSpawn 
+  - potion{type=DAMAGE_RESISTANCE;duration=999999;level=2;hasParticles=false} @self ~onSpawn 
+  - potion{type=REGENERATION;duration=999999;level=2;hasParticles=false} @self ~onSpawn 
+  - potion{type=SPEED;duration=999999;level=2;hasParticles=false} @self ~onSpawn 
+  
+wolf:
+  Skills:
+  - explosion{yield=100;blockdamage=true} @self ~onTimer:300
+  - remove @self ~onTimer:300
+  - message{m="§4Un Lobo Supernova spawneo cerca tuyo"} @PlayersInRadius{r=500} ~onSpawn
+  
+cat:
+  Skills:
+  - explosion{yield=100;blockdamage=true} @self ~onTimer:300
+  - remove @self ~onTimer:300
+  - message{m="§4Un Gato Supernova spawneo cerca tuyo"} @PlayersInRadius{r=500} ~onSpawn
+  
