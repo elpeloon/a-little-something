@@ -1,0 +1,666 @@
+herobrine:
+  Type: vindicator
+  Health: 100
+  Damage: 10
+  Disguise: player Nico665577 setCustomName "Herobrine"
+  Skills:
+  - potion{type=blindness;duration=100;level=0;hasParticles=true} @PIR{r=5} ~onTimer:20
+  - teleport{spreadh=1;spreadv=0} @target ~onTimer:100
+  Options:
+   PreventRandomEquipment: true
+   PreventOtherDrops: true
+   FollowRange: 64
+el_pelon:
+  Type: zombie
+  Disguise: player el_peloon
+  
+Hyspex_:
+  Type: zombie
+  Disguise: player Hyspex_ setCustomName ""
+  
+TheLore396:
+  Type: blaze
+  Disguise: player TheLore396 setCustomName "&8ABC"
+zombie_d1:
+  Type: zombie
+  Equipment:
+  - Zombie_d1 HAND
+conejo:
+  Type: zombie
+  Disguise: mannequin
+  MannequinOptions:
+    Player: Hyspex_
+Skeleton_d1:
+  Type: skeleton
+  Equipment:
+  - bow{enchants=ARROW_DAMAGE:2} HAND
+  
+creeper_d1:
+  Type: creeper
+  Skills:
+  - potion{type=speed;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  - skill{skill=creeperele_d3} @self ~onSpawn 0.25
+  
+creeperele_d3:
+  Type: creeper
+  Skills:
+  - potion{type=speed;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  Options:
+   SuperCharged: true
+   PreventSuicide: false
+   
+wardend0:
+  Type: WARDEN
+  Display: '&3Warden'
+  Health: 500
+  Drops:
+  - Libro_menging 1 1
+  
+phantom_d2:
+  Type: phantom
+  Health: 40
+  Options:
+   Size: 9
+   
+Magma_d2:
+  Type: magma_cube
+  Skills:
+  - potion{type=INVISIBILITY;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  - potion{type=GLOWING;duration=999999;level=0;hasParticles=false} @self ~onSpawn 
+Slime_d2:
+  Type: slime
+  Skills:
+  - potion{type=INVISIBILITY;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  - potion{type=GLOWING;duration=999999;level=0;hasParticles=false} @self ~onSpawn 
+  
+SPIDER_d2:
+  Type: SPIDER
+  Options:
+    PreventRenaming: false
+  Skills:
+  - randomskill{
+    skills=
+    VelocidadII,
+    FuerzaII,
+    RegeneracionII,
+    Invisible,
+    Glowing,
+    JUMPI,
+    DAMAGE_RESISTANCEI
+    } ~onSpawn
+  - randomskill{
+    skills=
+    VelocidadII,
+    FuerzaII,
+    RegeneracionII,
+    Invisible,
+    Glowing,
+    JUMPI,
+    DAMAGE_RESISTANCEI
+    } ~onSpawn 0.7
+  - randomskill{
+    skills=
+    VelocidadII,
+    FuerzaII,
+    RegeneracionII,
+    Invisible,
+    Glowing,
+    JUMPI,
+    DAMAGE_RESISTANCEI
+    } ~onSpawn 0.7
+    
+d2Hoglin:
+  Type: hoglin
+  Drops:
+  - corazon1 1 0.15
+
+d4Piglin:
+  Type: piglin
+  Health: 48
+  Equipment:
+  - netherite_sword{enchants=DAMAGE_ALL:5} hand
+  
+d4Pigman:
+  Type: zombified_piglin
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=1;hasParticles=true} @self ~onSpawn 
+  
+d4Ghast:
+  Type: GHAST
+  Health: 20
+  Skills:
+  - command{c="data merge entity <mob.uuid> {ExplosionPower:3}"} @self ~onSpawn
+  
+d4Guardian:
+  Type: guardian
+  
+d4drowned:
+  Type: drowned
+  Equipment:
+  - trident hand
+  Drops:
+  - trident 1 0.01
+  
+d4Rey_del_Oceano:
+  Type: drowned
+  Health: 80
+  Display: "&6Rey del Oceano"
+  Equipment:
+  - trident hand
+  Skills:
+  - explosion{yield=5;blockdamage=true} @target ~onBowHit
+  DamageModifiers:
+  - BLOCK_EXPLOSION -0.01
+  - ENTITY_EXPLOSION -0.01
+  Drops:
+  - Tridente_rey 1 0.5
+  
+zombie_d5:
+  Type: zombie
+  Equipment:
+  - Zombie_d1 HAND
+  - iron_helmet HEAD
+  - iron_chestplate CHEST
+  - iron_leggings LEGS
+  - iron_boots FEET
+  Skills:
+  - potion{type=SPEED;duration=999999;level=1;hasParticles=true} @self ~onSpawn 
+baby_zombie_d5:
+  Type: baby_zombie
+  Equipment:
+  - Zombie_d1 HAND
+  - iron_helmet HEAD
+  - iron_chestplate CHEST
+  - iron_leggings LEGS
+  - iron_boots FEET
+  Skills:
+  - potion{type=SPEED;duration=999999;level=1;hasParticles=true} @self ~onSpawn 
+Skeleton_d5:
+  Type: skeleton
+  Equipment:
+  - bow{enchants=ARROW_DAMAGE:5} HAND  
+
+d5Enderman:
+  Type: enderman
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=4;hasParticles=true} @self ~onSpawn 
+  - potion{type=RESISTANCE;duration=999999;level=2;hasParticles=true} @self ~onSpawn 
+  Drops:
+  - ender_pearl 5-15 1
+  
+d5Polar_bear:
+  Type: polar_bear
+  Damage: 400
+  Drops:
+  - corazon2 1 0.15
+  DamageModifiers:
+  - PROJECTILE -0.001
+spiderd5:
+  Type: spider
+  Skills:
+  - randomskill{
+    skills=
+    VelocidadII,
+    FuerzaII,
+    RegeneracionII,
+    Invisible,
+    JUMPI,
+    DAMAGE_RESISTANCEI
+    } ~onSpawn
+  - randomskill{
+    skills=
+    VelocidadII,
+    FuerzaII,
+    RegeneracionII,
+    Invisible,
+    JUMPI,
+    DAMAGE_RESISTANCEI
+    } ~onSpawn
+  - randomskill{
+    skills=
+    VelocidadII,
+    FuerzaII,
+    RegeneracionII,
+    Invisible,
+    JUMPI,
+    DAMAGE_RESISTANCEI
+    } ~onSpawn
+    
+cave_spiderd5:
+  Type: cave_spider
+  Skills:
+  - potion{type=poison;duration=300;level=4;hasParticles=true} @trigger ~onAttack
+  - randomskill{
+    skills=
+    VelocidadII,
+    FuerzaII,
+    RegeneracionII,
+    Invisible,
+    JUMPI,
+    DAMAGE_RESISTANCEI
+    } ~onSpawn
+  - randomskill{
+    skills=
+    VelocidadII,
+    FuerzaII,
+    RegeneracionII,
+    Invisible,
+    JUMPI,
+    DAMAGE_RESISTANCEI
+    } ~onSpawn
+  - randomskill{
+    skills=
+    VelocidadII,
+    FuerzaII,
+    RegeneracionII,
+    Invisible,
+    JUMPI,
+    DAMAGE_RESISTANCEI
+    } ~onSpawn
+    
+Glacial_Specterd5:
+  Type: stray
+  Display: "&6Glacial Specter"
+  Health: 70
+  Equipment:
+  - bow{enchants=ARROW_DAMAGE:50} hand
+  Skills:
+  - potion{type=SPEED;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  - potion{type=SLOW;duration=300;level=4;hasParticles=false} @trigger ~onBowHit
+  - freeze{ticks=300} @trigger ~onBowHit
+  - shieldbreak{duration=300} @trigger ~onBowHit
+  Drops:
+  - Spectral_Helmet 1 0.15
+Spectral_Mummyd5:
+  Type: husk
+  Health: 100
+  Display: "&6Spectral Mommy"
+  Skills:
+  - potion{type=SPEED;duration=999999;level=9;hasParticles=false} @self ~onSpawn 
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=3;hasParticles=false} @self ~onSpawn 
+  - potion{type=SLOW;duration=100;level=1;hasParticles=false} @trigger ~onAttack 0.5
+  Equipment:
+  - netherite_spear hand
+  Drops:
+  - Spectral_Chestplate 1 0.10
+Spectral_Blazed5:
+  Type: blaze
+  Display: "&6Spectral Blaze"
+  Damage: 40
+  Skills:
+  - potion{type=DAMAGE_RESISTANCE;duration=999999;level=3;hasParticles=false} @self ~onSpawn 
+  - skill{s=esqueleto_certero;sync=true} ~onShoot
+  - lightning{d=30} @target ~onShoot
+  Drops:
+  - Spectral_leggings 1 0.15
+Spectral_Blasterd5:
+  Type: ghast
+  Display: "&6Spectral Blaster"
+  Health: 20
+  Skills:
+  - command{c="data merge entity <mob.uuid> {ExplosionPower:5}"} @self ~onSpawn
+  Drops:
+  - Spectral_boots 1 0.20
+  
+d6Snow_golem:
+  Type: snow_golem
+  Skills:
+  - damage{amount=50} @trigger ~onBowHit
+  - skill{s=despawn} @self ~onTimer:1000
+  AIGoalSelectors:
+  - clear
+  - rangedattack
+  - randomstroll
+  AITargetSelectors:
+  - clear
+  - players
+  - golems
+  Options:
+   Despawn: NORMAL
+
+d6Vindicator:
+  Type: vindicator
+  Equipment:
+  - netherite_axe hand
+  
+d6pillager:
+  Type: pillager
+  Equipment:
+  - crossbow{enchants=QUICK_CHARGE:3} HAND
+  
+d6illusioner:
+  Type: illusioner
+  Equipment:
+  - bow{enchants=ARROW_DAMAGE:10} hand
+  
+d6Hoglin:
+  Type: hoglin
+  Health: 80
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=4;hasParticles=false} @self ~onSpawn 
+  Drops:
+  - corazon1 1 0.15
+d6delfin:
+  Type: dolphin
+  Display: "&6Delfin de la muerte"
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=9;hasParticles=false} @self ~onSpawn 
+  - potion{type=DAMAGE_RESISTANCE;duration=999999;level=2;hasParticles=false} @self ~onSpawn 
+  AIGoalSelectors:
+  - 0 clear
+  - 1 meleeattack
+  - 2 randomstroll
+  AITargetSelectors:
+  - 0 clear
+  - 1 players
+  
+d6Breeze:
+  Type: breeze
+  Health: 30
+  Skills:
+  - swap @trigger ~onBowHit 
+
+    
+d6Ravager:
+  Type: ravager
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=9;hasParticles=false} @self ~onSpawn 
+  
+d7Iron_golem:
+  Type: iron_golem
+  AIGoalSelectors:
+  - 0 clear
+  - 1 meleeattack
+  - 2 randomstroll
+  AITargetSelectors:
+  - 0 clear
+  - 1 players
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=3;hasParticles=false} @self ~onSpawn 
+  - skill{skill=King_of_Enduranced5} @self ~onSpawn 0.25
+  - skill{s=despawn} @self ~onTimer:1000
+creeper_d7:
+  Type: creeper
+  Skills:
+  - potion{type=speed;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  - skill{skill=creeperele_d7} @self ~onSpawn 0.25
+  Options:
+   PreventSuicide: true
+creeperele_d7:
+  Type: creeper
+  Skills:
+  - potion{type=speed;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  Options:
+   SuperCharged: true
+   PreventSuicide: true
+
+wither_skeletond7:
+  Type: wither_skeleton
+  Skills:
+  - potion{type=SPEED;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  Equipment:
+  - netherite_sword{enchants=DAMAGE_ALL:6;enchants=FIRE_ASPECT:5} HAND
+piglin_bruted7:
+  Type: piglin_brute
+  Display: "&6Corrupted Brutes"
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=4;hasParticles=false} @self ~onSpawn 
+  - potion{type=SPEED;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  Equipment:
+  - netherite_axe{enchants=KNOCKBACK:4} HAND
+  
+King_of_Enduranced5:
+  Type: iron_golem
+  Health: 200
+  Display: "&6King of Endurance"
+  DamageModifiers:
+  - PROJECTILE -0.01
+  - BLOCK_EXPLOSION -0.01
+  - ENTITY_EXPLOSION -0.01
+  Skills:
+  - skill{s=despawn} @self ~onTimer:1000
+  - explosion{yield=5;blockdamage=false} @target ~onTimer:150
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=5;hasParticles=false} @self ~onSpawn 
+  AIGoalSelectors:
+  - 0 clear
+  - 1 meleeattack
+  - 2 randomstroll
+  AITargetSelectors:
+  - 0 clear
+  - 1 players
+  Drops:
+  - Endurace_Totem 1 1
+  
+mini_warden:
+  Type: warden
+  Display: '&3Mini Warden'
+  Health: 100
+  Options:
+    Scale: 0.6
+  Drops:
+  - experience_bottle 32 1
+ravager_d8:
+  Type: ravager
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=9;hasParticles=false} @self ~onSpawn 
+  - effect:spin{duration=20;velocity=20} @Trigger ~onAttack
+  
+d8Pigman:
+  Type: zombified_piglin
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=1;hasParticles=true} @self ~onSpawn 
+  Equipment:
+  - netherite_helmet{enchants=PROTECTION_ENVIRONMENTAL:2} HEAD
+  - netherite_chestplate{enchants=PROTECTION_ENVIRONMENTAL:2} CHEST
+  - netherite_LEGGINGS{enchants=PROTECTION_ENVIRONMENTAL:2} LEGS 
+  - netherite_BOOTS{enchants=PROTECTION_ENVIRONMENTAL:2} FEET
+  
+Withering_Blazed5:
+  Type: blaze
+  Health: 10
+  Display: "&6Withering Blaze"
+  Skills:
+  - skill{s=esqueleto_certero;sync=true} ~onShoot
+  - shootskull{y=1;v=1} @target ~onShoot
+
+Punching_Blazed5:
+  Type: blaze
+  Display: "&6Punching Blaze"
+  Skills:
+  - throw{velocity=1000;velocityY=0} @trigger ~onBowHit
+
+
+  
+Magma_d8:
+  Type: magma_cube
+  Skills:
+  - potion{type=INVISIBILITY;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  - potion{type=GLOWING;duration=999999;level=0;hasParticles=false} @self ~onSpawn 
+  Options:
+    Size: 10
+Slime_d8:
+  Type: slime
+  Skills:
+  - potion{type=INVISIBILITY;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  - potion{type=GLOWING;duration=999999;level=0;hasParticles=false} @self ~onSpawn 
+  Options:
+    Size: 10
+    
+d8Piglin:
+  Type: piglin
+  Health: 48
+  Equipment:
+  - crossbow{enchants=MULTISHOT:1;enchants=QUICK_CHARGE:3} hand
+  
+creeper_d9:
+  Type: creeper
+  Skills:
+  - potion{type=speed;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  - skill{skill=creeperele_d9} @self ~onSpawn 0.25
+  Options:
+   PreventSuicide: true
+   Scale: 0.7
+creeperele_d9:
+  Type: creeper
+  Skills:
+  - potion{type=speed;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  Options:
+   SuperCharged: true
+   Scale: 0.7
+   PreventSuicide: true
+   
+Electromancer_Skeletond9:
+  Type: skeleton
+  Display: "&6Electromancer Skeleton"
+  Health: 20
+  Skills:
+  - lightning{d=20} @trigger ~onBowHit
+  
+Sniper_Sharpshooterd9:
+  Type: skeleton
+  Health: 20
+  Display: "&6Sniper Sharpshooter"
+  Options:
+    FollowRange: 64
+  Skills:
+  - skill{s=esqueleto_certero;sync=true} ~onShoot
+  - damage{a=10} @target ~onShoot
+  
+Magnetic_Archerd9:
+  Type: skeleton
+  Health: 20
+  Display: "&6Magnetic Archer"
+  Equipment:
+  - bow{enchants=ARROW_DAMAGE:25} HAND
+  Skills:
+  - throw{velocity=-50;velocityY=0} @trigger ~onBowHit
+  
+d9Enderman:
+  Type: enderman
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=9;hasParticles=true} @self ~onSpawn 
+  - potion{type=RESISTANCE;duration=999999;level=2;hasParticles=true} @self ~onSpawn 
+  - potion{type=SLOW;duration=500;level=1;hasParticles=false} @target ~onAttack
+  Drops:
+  - ender_pearl 5-15 1
+  
+d9Endermite:
+  Type: endermite
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=14;hasParticles=true} @self ~onSpawn 
+  
+silverfishd9:
+  Type: silverfish
+  Skills:
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=4;hasParticles=false} @self ~onSpawn 
+  - potion{type=DAMAGE_RESISTANCE;duration=999999;level=2;hasParticles=false} @self ~onSpawn 
+  - potion{type=REGENERATION;duration=999999;level=2;hasParticles=false} @self ~onSpawn 
+  - potion{type=SPEED;duration=999999;level=2;hasParticles=false} @self ~onSpawn 
+  
+Sculk_Zombie:
+  Type: zombie
+  Health: 120
+  Damage: 10
+  Display: "&6Sculk Zombie"
+  Skills:
+  - potion{type=DARKNESS;duration=250;level=0;hasParticles=false} @target ~onAttack
+  - potion{type=SPEED;duration=999999;level=9;hasParticles=false} @self ~onSpawn 
+  Drops:
+  - sculk4 2-3 1
+Sculk_Crepeer:
+  Type: creeper
+  Display: "&6Sculk Creeper"
+  Skills:
+  - potion{type=DARKNESS;duration=250;level=0;hasParticles=false} @target ~onAttack
+  - potion{type=SPEED;duration=999999;level=2;hasParticles=false} @self ~onSpawn   
+  Options:
+    FuseTicks: 10
+    PreventSuicide: true
+    ExplosionRadius: 5
+    Scale: 0.7
+  Drops:
+  - sculk1 2-3 1
+Sculk_Enderman:
+  Type: enderman
+  Display: "&6Sculk Enderman"
+  Health: 200
+  Damage: 20
+  Skills:
+  - potion{type=DARKNESS;duration=250;level=0;hasParticles=false} @target ~onAttack
+  - potion{type=SPEED;duration=999999;level=2;hasParticles=false} @self ~onSpawn   
+  - potion{type=SLOW;duration=500;level=3;hasParticles=false} @target ~onAttack
+  Drops:
+  - sculk3 2-3 1
+Sculk_Blaze:
+  Type: blaze
+  Display: "&6Sculk Blaze"
+  Skills:
+  - skill{s=esqueleto_certero;sync=true} ~onShoot
+  - potion{type=DARKNESS;duration=500;level=0;hasParticles=false} @target ~onbowhit
+  - shootfireball{y=3;v=0.1} @target ~onShoot
+  Drops:
+  - sculk2 2-3 1
+  
+sulfurfish:
+  Type: silverfish
+  Skills:
+  - summon{type=mini_warden;amount=1;radius=0} @self ~onDeath 0.25
+  - potion{type=INCREASE_DAMAGE;duration=999999;level=4;hasParticles=false} @self ~onSpawn 
+  - potion{type=DAMAGE_RESISTANCE;duration=999999;level=2;hasParticles=false} @self ~onSpawn 
+  - potion{type=REGENERATION;duration=999999;level=2;hasParticles=false} @self ~onSpawn 
+  - potion{type=SPEED;duration=999999;level=2;hasParticles=false} @self ~onSpawn 
+  
+Zorronotelolleves:
+  Type: fox
+  Skills: 
+  - skill{s=despawn} @self ~onTimer:1000
+  - stealitem{types=BOW,NETHERITE_BOOTS,NETHERITE_HELMET,NETHERITE_CHESTPLATE,NETHERITE_LEGGINGS,NETHERITE_SWORD,NETHERITE_PICKAXE,NETHERITE_SHOVEL,NETHERITE_HOE,NETHERITE_AXE,TOTEM_OF_UNDYING,GOLDEN_APPLE,MACE,ENDER_PEARL;dropchance=1} @trigger ~onAttack
+  AIGoalSelectors:
+  - clear
+  - meleeattack
+  - randomstroll
+  AITargetSelectors:
+  - clear
+  - players
+  - golems   
+  Options:
+   PreventRandomEquipment: true
+   Despawn: CHUNK 
+   
+Lobo_supernova:
+  Type: wolf
+  Skills:
+  - explosion{yield=150;blockdamage=true} @self ~onTimer:300
+  - remove @self ~onTimer:300
+  - message{m="§4Un Lobo Supernova spawneo cerca tuyo"} @PlayersInRadius{r=100} ~onSpawn
+  
+gato_supernova:
+  Type: cat
+  Skills:
+  - explosion{yield=100;blockdamage=true} @self ~onTimer:300
+  - remove @self ~onTimer:300
+  - message{m="§4Un Gato Supernova spawneo cerca tuyo"} @PlayersInRadius{r=500} ~onSpawn
+  
+gato_supernova_nether:
+  Type: cat
+  Skills:
+  - explosion{yield=100;blockdamage=false} @self ~onTimer:300
+  - remove @self ~onTimer:300
+  - message{m="§4Un Gato Supernova spawneo cerca tuyo"} @PlayersInRadius{r=500} ~onSpawn
+  
+Explosive_Marksmand10:
+  Type: skeleton
+  Health: 20
+  Display: "&6Explosive Marksman"
+  Skills:
+  - explosion{yield=3;blockdamage=true} @trigger ~onBowHit
+  - potion{type=SPEED;duration=999999;level=1;hasParticles=false} @self ~onSpawn 
+  DamageModifiers:
+  - BLOCK_EXPLOSION -0.01
+  - ENTITY_EXPLOSION -0.01
+  
+d10The_Hexbound_Witch:
+  Type: witch
+  Display: "The Hexbound Witch"
+  Skills:
+  - skill{s=pocion_hex;sync=true} @target ~onTimer:100
