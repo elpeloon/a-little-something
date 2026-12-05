@@ -1,0 +1,39 @@
+  totem_fail_normal:
+    type: custom
+    enabled: true
+    custom_event_data:
+      event: org.bukkit.event.entity.EntityResurrectEvent
+      player_variable: getEntity()
+      variables_to_capture:
+      - '%res%;isCancelled()'
+    conditions:
+    - '%res% equals false'
+    - '%checkitem_getinfo:mainhand_lorecontains:% equals '
+    - '%checkitem_getinfo:mainhand_mat:% equals TOTEM_OF_UNDYING'
+    - '%random_1_100% <= 20'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'console_command: tellraw @a ["",{"text":"El Tótem falló!","bold":true,"color":"gold"},{"text":"\n
+        "}]'
+      - 'playsound: ENTITY_WITHER_HURT;1;0.8'
+  
+  totem_fail_normal2:
+    type: custom
+    enabled: true
+    custom_event_data:
+      event: org.bukkit.event.entity.EntityResurrectEvent
+      player_variable: getEntity()
+      variables_to_capture:
+      - '%res%;isCancelled()'
+    conditions:
+    - '%res% equals false'
+    - '%checkitem_getinfo:mainhand_mat:% !equals TOTEM_OF_UNDYING'
+    - '%checkitem_getinfo:offhand_lorecontains:% equals '
+    - '%random_1_100% <= 20'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'console_command: tellraw @a ["",{"text":"El Tótem falló!","bold":true,"color":"gold"},{"text":"\n
+        "}]'
+      - 'playsound: ENTITY_WITHER_HURT;1;0.8'
